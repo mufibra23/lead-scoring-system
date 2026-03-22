@@ -19,6 +19,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import os
 
+import utils.transport
+import utils.session
 # ============================================================
 # CONFIG
 # ============================================================
